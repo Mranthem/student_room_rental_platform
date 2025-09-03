@@ -1,0 +1,2 @@
+# student_room_rental_platform
+ •	Student-first room rental platform designed to connect students with trusted student hosts or verified landlords. •	Peer-to-peer ecosystem where students can list, rent, and review accommodations-built by students, 	 for students. •	Communtiy-driven trust with student ID verification, peer review, and photos of rooms. •	Referral and reward system to encourage students to invite friends and grow the community organically.
